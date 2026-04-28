@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKValidateExternalInvoiceDescription\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CTKValidateExternalInvoiceDescription||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{428CFB3C-C95C-440B-A94A-AF5BAF74A51B}|CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription.csproj|c:\\users\\omarehmaide\\source\\repos\\ctkvalidateexternalinvoicedescription\\ctkvalidateexternalinvoicedescription\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|f8d6553f-f752-4dbf-acb6-f291b744a792"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CTKValidateExternalInvoiceDescription",
+              "DocumentMoniker": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription.csproj",
+              "RelativeDocumentMoniker": "CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription.csproj",
+              "ToolTip": "C:\\Users\\OmarEhmaide\\source\\repos\\CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription.csproj",
+              "RelativeToolTip": "CTKValidateExternalInvoiceDescription\\CTKValidateExternalInvoiceDescription.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-26T11:34:31.147Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
